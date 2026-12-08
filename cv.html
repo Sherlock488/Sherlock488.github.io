@@ -6,144 +6,116 @@
 <title>Qiyuan Shi — CV</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
 <style>
-  @page { size: Letter; margin: 0.6in 0.65in; }
+  @page { size: Letter; margin: 0.4in 0.6in; }
   * { box-sizing: border-box; }
   body {
     margin: 0 auto;
-    max-width: 7.2in;
+    max-width: 7.3in;
     padding: 24px 16px;
     background: #fff;
     color: #111;
-    font: 10.5pt/1.42 "Source Serif 4", Georgia, serif;
+    font: 10pt/1.33 "Source Serif 4", Georgia, serif;
   }
   @media print { body { padding: 0; max-width: none; } }
   a { color: inherit; text-decoration: none; }
-  h1 { font-size: 20pt; font-weight: 600; margin: 0; text-align: center; }
-  .contact { text-align: center; margin: 2px 0 10px; font-size: 10pt; }
+  h1 { font-size: 22pt; font-weight: 400; margin: 0; text-align: center; letter-spacing: .01em; }
+  .contact { text-align: center; margin: 2px 0 6px; font-size: 9.5pt; }
   h2 {
-    font-size: 11pt; font-weight: 600; text-transform: uppercase; letter-spacing: .06em;
-    margin: 12px 0 5px; padding-bottom: 2px; border-bottom: 1px solid #111;
+    font-size: 14pt; font-weight: 700; margin: 10px 0 5px; padding-bottom: 1px;
+    border-bottom: 0.8px solid #111; break-after: avoid;
   }
-  .entry { margin-bottom: 7px; }
-  h2 { break-after: avoid; }
-  li { break-inside: avoid; }
-  .line { display: flex; justify-content: space-between; gap: 12px; }
-  .line b { font-weight: 600; }
-  .line .r { white-space: nowrap; }
-  .sub { font-style: italic; }
-  ul { margin: 2px 0 0; padding-left: 16px; }
-  li { margin: 1px 0; }
+  .entry { margin-bottom: 6px; }
+  .hd, .sc { display: flex; justify-content: space-between; gap: 14px; }
+  .hd { font-weight: 700; break-after: avoid; }
+  .sc { font-variant: small-caps; font-size: 9.5pt; break-after: avoid; }
+  .hd span:last-child, .sc span:last-child { white-space: nowrap; }
+  ul { margin: 2px 0 0; padding-left: 15px; break-before: avoid; }
+  li { margin: 1px 0; break-inside: avoid; }
+  .pubs li { margin: 3px 0; }
+  .pubs i { font-style: italic; }
+  .venue { text-decoration: underline; text-underline-offset: 2px; }
+  .row { display: flex; justify-content: space-between; gap: 14px; font-weight: 700; }
+  .skills { display: grid; grid-template-columns: max-content 1fr; column-gap: 10px; }
+  .skills b { font-weight: 700; }
   p { margin: 0; }
 </style>
 </head>
 <body>
   <h1>Qiyuan Shi</h1>
   <div class="contact">
-    Department of Computer Science, Rutgers University ·
-    <a href="mailto:qiyuan.shi@rutgers.edu">qiyuan.shi@rutgers.edu</a><br>
+    <a href="mailto:qiyuan.shi@rutgers.edu">qiyuan.shi@rutgers.edu</a> ·
     <a href="https://sherlock488.github.io/">sherlock488.github.io</a> ·
     <a href="https://scholar.google.com/citations?user=thahI6AAAAAJ">Google Scholar</a> ·
-    <a href="https://www.linkedin.com/in/qiyuan-shi-rutgers/">linkedin.com/in/qiyuan-shi-rutgers</a> ·
-    <a href="https://github.com/Sherlock488">github.com/Sherlock488</a>
+    <a href="https://www.linkedin.com/in/qiyuan-shi-rutgers/">LinkedIn</a> ·
+    <a href="https://github.com/Sherlock488">GitHub</a>
   </div>
-
-  <h2>Research Interests</h2>
-  <p>Controllable and accountable large language models: activation steering, synthetic training data,
-    data-use auditing and membership inference, and LLM evaluation and safety.</p>
 
   <h2>Education</h2>
   <div class="entry">
-    <div class="line"><b>Rutgers University–New Brunswick</b><span class="r">Sep 2026 – present</span></div>
-    <div class="line"><span class="sub">PhD in Computer Science · Advisor: Prof. Ruixiang (Ryan) Tang</span><span class="r">New Brunswick, NJ</span></div>
+    <div class="hd"><span>Rutgers University–New Brunswick</span><span>Sep. 2026 – Present</span></div>
+    <div class="sc"><span>Ph.D. in Computer Science, Advisor: Prof. Ruixiang (Ryan) Tang</span><span>New Brunswick, NJ</span></div>
   </div>
   <div class="entry">
-    <div class="line"><b>University of Science and Technology of China (USTC)</b><span class="r">Sep 2022 – Jul 2026</span></div>
-    <div class="line"><span class="sub">B.Eng. in Computer Science, School of the Gifted Young</span><span class="r">Hefei, China</span></div>
+    <div class="hd"><span>University of Science and Technology of China (USTC)</span><span>Sep. 2022 – Jul. 2026</span></div>
+    <div class="sc"><span>B.Eng. in Computer Science, <b>Special Class for the Gifted Young</b>, GPA: 85.53/100</span><span>Hefei, China</span></div>
+  </div>
+
+  <h2>Experience</h2>
+  <div class="entry">
+    <div class="hd"><span>Rutgers University: PhD Researcher</span><span>Sep. 2026 – Present</span></div>
+    <div class="sc"><span>Advisor: Prof. Ruixiang (Ryan) Tang</span><span>New Brunswick, NJ</span></div>
     <ul>
-      <li>GPA: 85.53/100. Selected coursework: Fundamentals of Artificial Intelligence (98), Foundations of Algorithms (96),
-        Mathematical Analysis (96), Introduction to Deep Learning (94), Linear Algebra (92), Probability and Mathematical Statistics (90).</li>
+      <li>Proposed GradSteer, which steers an LLM data generator toward the target model’s gradient gaps and beats the strongest
+        synthesis baseline by 4.5 points on average (first author, in preparation for ICML 2027).</li>
+      <li>Led team Rutgers-TRAIL in the NeurIPS 2026 Steerability Challenge on reducing LLM dishonesty; ranked 1st in the
+        Week 5 official evaluation and invited to give a talk at the NeurIPS 2026 workshop.</li>
+    </ul>
+  </div>
+  <div class="entry">
+    <div class="hd"><span>Johns Hopkins University: Research Assistant</span><span>Jul. 2025 – Feb. 2026</span></div>
+    <div class="sc"><span>Advisor: Prof. Yinzhi Cao</span><span></span></div>
+    <ul>
+      <li>Proposed DualAdapter for label-only auditing of whether specific text was used to train an LLM, and built the DAudit
+        pipeline (second author, under review at WWW 2027).</li>
+      <li>Trained a Transformer attack model that infers which training stage used a sample (second author).</li>
+    </ul>
+  </div>
+  <div class="entry">
+    <div class="hd"><span>USTC: Research Assistant</span><span>Jul. 2024 – Feb. 2026</span></div>
+    <div class="sc"><span>Advisor: Prof. Qi Liu</span><span>Hefei, China</span></div>
+    <ul>
+      <li>Co-designed and implemented FairRO, a robust-optimization method for fairness without demographics.</li>
+      <li>Implemented baselines and the evaluation pipeline for an intersectional fairness benchmark (EMNLP 2026).</li>
     </ul>
   </div>
 
-  <h2>Publications</h2>
-  <div class="entry"><p>Zheng Zhang, Yifan Wu, Yuxiang Zhou, Qi Liu, Qingyang Mao, Ning Li, Weibo Gao, <b>Qiyuan Shi</b>, Zhenya Huang, Baosheng Yu.
-    <b>Beyond Single-Attribute Auditing: A Configurable Multi-Attribute Benchmark for Intersectional Fairness in LLMs.</b>
-    <i>EMNLP 2026</i> (Main Conference).</p></div>
-
-  <h2>Manuscripts</h2>
-  <div class="entry"><p><b>DAudit: Data-use Auditing of Large Language Models.</b> Under review, 2026.</p></div>
-  <div class="entry"><p><b>Membership Attribution against Large Language Models.</b> Under review, 2026.</p></div>
-  <div class="entry"><p><b>UpdateSteer: Set-Conditioned Activation Control for Synthetic Training Data.</b> In preparation.</p></div>
-
-  <h2>Research Experience</h2>
-  <div class="entry">
-    <div class="line"><b>UpdateSteer: Set-Conditioned Activation Control for Synthetic Data</b><span class="r">2026 – present</span></div>
-    <div class="line"><span class="sub">PhD research, Rutgers University · Advisor: Prof. Ruixiang (Ryan) Tang</span></div>
-    <ul>
-      <li>Jointly selects activation interventions for a set of synthetic examples, using learner gradients to represent each example’s
-        update signal and set-level statistical matching to make examples complementary.</li>
-      <li>Evaluated on toxicity detection, reward modeling, verifiable instruction following, and prompt-injection detection.</li>
-    </ul>
-  </div>
-  <div class="entry">
-    <div class="line"><b>DAudit: Data-use Auditing of Large Language Models</b><span class="r">Jul 2025 – Jan 2026</span></div>
-    <div class="line"><span class="sub">Research Assistant, Johns Hopkins University · Advisor: Prof. Yinzhi Cao</span></div>
-    <ul>
-      <li>Black-box auditing of whether specific data were used in post-training, under label-only and logits access, with formal
-        false-discovery-rate guarantees; supports copyright compliance and “Do-Not-Train” verification.</li>
-      <li>Proposed the DualBank alignment scheme and built the end-to-end pipeline: data marking, per-sample Shadow-LoRA training,
-        query scheduling, Δ-score computation, and sequential decision thresholds.</li>
-      <li>Ran ablations on paraphrase/noise level, bank size, LoRA rank, target layers, and constraint strength, plus runtime and
-        statistical-power analyses; co-authored the methods section.</li>
-    </ul>
-  </div>
-  <div class="entry">
-    <div class="line"><b>Membership Attribution against Large Language Models</b><span class="r">Sep 2025 – Feb 2026</span></div>
-    <div class="line"><span class="sub">Research Assistant, Johns Hopkins University · Advisor: Prof. Yinzhi Cao</span></div>
-    <ul>
-      <li>Moved beyond binary membership inference to attributing <i>which</i> training stage used a sample, under low false-positive constraints.</li>
-      <li>Built attribution signals from cross-stage output-probability differences and trained a Transformer-based attack model;
-        adapted it to restricted-logit access via probability recovery and entropy features.</li>
-      <li>Reproduced Blind Attribution and six calibrated MI baselines; set up PT–PT (Pythia snapshots), FT–FT (FineWeb/UltraFeedback
-        with Llama 3/Qwen 3), and PT–FT (WikiMIA with Llama 2/GPT-J/Pythia/OPT) settings.</li>
-    </ul>
-  </div>
-  <div class="entry">
-    <div class="line"><b>FairRO: Fairness without Demographics from a Robust Optimization Perspective</b><span class="r">Sep 2024 – Feb 2026</span></div>
-    <div class="line"><span class="sub">Research Assistant, USTC · Advisor: Prof. Qi Liu</span></div>
-    <ul>
-      <li>Controls worst-group risk and exposure when only aggregate group proportions are known. Co-designed the ambiguity set and
-        min–max training objective.</li>
-      <li>Implemented the trainer and a pluggable re-ranking module; ran ablations on proportion misspecification, sample size,
-        loss families, and constraint strength; prepared reproducible scripts and documentation.</li>
-    </ul>
-  </div>
-  <div class="entry">
-    <div class="line"><b>Multi-Attribute Benchmark for Intersectional Fairness in LLMs (EMNLP 2026)</b><span class="r">Jul 2024 – Jan 2025</span></div>
-    <div class="line"><span class="sub">Research Assistant, USTC · Advisor: Prof. Qi Liu</span></div>
-    <ul>
-      <li>Implemented baselines and a unified prompting pipeline; ran multi-model, multi-dataset experiments with uncertainty analysis;
-        drafted the results and discussion.</li>
-    </ul>
-  </div>
+  <h2>Selected Publications</h2>
+  <ul class="pubs">
+    <li><b>Qiyuan Shi</b>, Ruixiang Tang. <i>GradSteer: Steering Data Generators with the Target Model’s Gradient Gaps.</i>
+      <span class="venue">In preparation for ICML 2027</span>.</li>
+    <li>Bo Hui, <b>Qiyuan Shi</b>, Neil Zhenqiang Gong, Yinzhi Cao. <i>DAudit: Data-use Auditing of Large Language Models.</i>
+      <span class="venue">Under review at WWW 2027</span>.</li>
+    <li>Bo Hui, <b>Qiyuan Shi</b>, Neil Zhenqiang Gong, Philippe Burlina, Yinzhi Cao. <i>Membership Attribution against Large
+      Language Models.</i> <span class="venue">Manuscript, 2026</span>.</li>
+    <li>Zheng Zhang, Yifan Wu, Yuxiang Zhou, Qi Liu, Qingyang Mao, Ning Li, Weibo Gao, <b>Qiyuan Shi</b>, Zhenya Huang,
+      Baosheng Yu. <i>Beyond Single-Attribute Auditing: A Configurable Multi-Attribute Benchmark for Intersectional Fairness in
+      LLMs.</i> <span class="venue">EMNLP 2026 Main</span>.</li>
+  </ul>
 
   <h2>Teaching</h2>
-  <div class="entry">
-    <div class="line"><span><b>Teaching Assistant</b>, Department of Computer Science, Rutgers University</span><span class="r">Fall 2026</span></div>
-  </div>
+  <div class="row"><span>Teaching Assistant, CS 550 Massive Data Mining, Rutgers University</span><span>Fall 2026</span></div>
 
-  <h2>Honors and Awards</h2>
-  <div class="entry">
-    <div class="line"><span>Bronze Medal (team), ICPC China National Contest</span><span class="r">2024</span></div>
-    <div class="line"><span>First Prize, Anhui Provincial Robot Competition (Programming Track)</span><span class="r">2023</span></div>
-    <div class="line"><span>Second Prize, Anhui Provincial College Students’ Mathematics Competition</span><span class="r">2022</span></div>
-    <div class="line"><span>Outstanding Student Scholarship (Bronze), USTC</span><span class="r">2022</span></div>
-  </div>
+  <h2>Awards</h2>
+  <div class="row"><span>Bronze Medal (team), ICPC China National Contest</span><span>2024</span></div>
+  <div class="row"><span>First Prize, Anhui Provincial Robot Competition (Programming Track)</span><span>2023</span></div>
+  <div class="row"><span>Second Prize, Anhui Provincial College Students’ Mathematics Competition</span><span>2022</span></div>
+  <div class="row"><span>Outstanding Student Scholarship (Bronze), USTC</span><span>2022</span></div>
 
   <h2>Skills</h2>
-  <p><b>Languages:</b> Python, C++. <b>ML:</b> LoRA, DPO, RLHF, RAG, activation steering, membership inference.
-    <b>Tools:</b> LaTeX, MATLAB, Mathematica.</p>
+  <div class="skills">
+    <b>Technical</b><span>Python, C++, PyTorch, Hugging Face Transformers, LoRA, DPO, RLHF, Slurm, Git, LaTeX</span>
+  </div>
 </body>
 </html>
