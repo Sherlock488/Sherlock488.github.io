@@ -77,8 +77,19 @@
   }
   header h1 .zh { font-size: 1.25rem; font-weight: 500; color: var(--muted); margin-left: .4rem; }
   .role { color: var(--muted); margin: .5rem 0 1.1rem; }
-  .links { display: flex; flex-wrap: wrap; gap: .5rem 1.4rem; font-weight: 500; }
-  .links .wechat { color: var(--muted); }
+  .links { position: relative; display: flex; flex-wrap: wrap; gap: .5rem 1.4rem; font-weight: 500; }
+  .wechat-btn { font: inherit; color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer; }
+  .wechat-btn:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .wechat-pop {
+    position: absolute; top: calc(100% + .6rem); left: 0; z-index: 10;
+    display: flex; flex-direction: column; align-items: center; gap: .35rem;
+    padding: .7rem .7rem .55rem; background: #fff; color: #555;
+    border: 1px solid var(--rule); border-radius: 10px;
+    box-shadow: 0 6px 24px rgba(0,0,0,.12);
+    font-size: .8rem; font-weight: 400;
+  }
+  .wechat-pop[hidden] { display: none; }
+  .wechat-pop img { width: 180px; height: 180px; display: block; }
 
   section { margin-top: 3rem; }
   h2 {
@@ -146,7 +157,11 @@
       <a href="https://scholar.google.com/citations?user=thahI6AAAAAJ">Google Scholar</a>
       <a href="https://www.linkedin.com/in/qiyuan-shi-rutgers/">LinkedIn</a>
       <a href="https://github.com/Sherlock488">GitHub</a>
-      <span class="wechat">WeChat: sherlock_488</span>
+      <button type="button" class="wechat-btn" aria-expanded="false" aria-controls="wechat-pop">WeChat</button>
+      <div class="wechat-pop" id="wechat-pop" hidden>
+        <img src="wechat-qr.png" alt="WeChat QR code" width="180" height="180">
+        <span>WeChat ID: sherlock_488</span>
+      </div>
     </nav>
     </div>
   </header>
@@ -235,5 +250,14 @@
 
   <footer>Last updated December 2026</footer>
 </main>
+<script>
+  (function () {
+    var btn = document.querySelector('.wechat-btn'), pop = document.getElementById('wechat-pop');
+    function setOpen(open) { pop.hidden = !open; btn.setAttribute('aria-expanded', String(open)); }
+    btn.addEventListener('click', function (e) { e.stopPropagation(); setOpen(pop.hidden); });
+    document.addEventListener('click', function (e) { if (!pop.contains(e.target)) setOpen(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setOpen(false); });
+  })();
+</script>
 </body>
 </html>
